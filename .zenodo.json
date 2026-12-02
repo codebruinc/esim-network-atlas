@@ -1,0 +1,13 @@
+{
+  "title": "eSIM Network Atlas: SIM registration laws by country and eSIM networks",
+  "upload_type": "dataset",
+  "description": "<p>Sourced, dated rules on local SIM card registration (ID, ID plus fingerprint or face scan, or none) for 142 countries, plus VPN legality, telecom data retention and data protection law where a sourced answer exists. Also the mobile networks that issue travel eSIMs, their owners (company statements and government records, linked) and the countries where their traffic reaches the internet.</p><p>Every fact carries its source URLs and the date it was last checked. Browse it at <a href=\"https://pikasim.com/sim-registration-laws-by-country\">pikasim.com/sim-registration-laws-by-country</a> and <a href=\"https://pikasim.com/esim-networks\">pikasim.com/esim-networks</a>; method at <a href=\"https://pikasim.com/esim-networks/method\">pikasim.com/esim-networks/method</a>.</p><p>Published by PikaSim, which sells travel eSIMs.</p>",
+  "creators": [{ "name": "PikaSim" }],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["SIM card registration", "eSIM", "mobile networks", "data retention", "privacy law", "VPN"],
+  "related_identifiers": [
+    { "identifier": "https://pikasim.com/esim-networks", "relation": "isSupplementTo", "resource_type": "other" },
+    { "identifier": "https://pikasim.com/sim-registration-laws-by-country", "relation": "isSupplementTo", "resource_type": "other" }
+  ]
+}
