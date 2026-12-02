@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "eSIM Network Atlas: SIM registration laws by country and eSIM networks"
+type: dataset
+authors:
+  - name: "PikaSim"
+    website: "https://pikasim.com"
+url: "https://pikasim.com/esim-networks"
+repository-code: "https://github.com/codebruinc/esim-network-atlas"
+license: CC-BY-4.0
+date-released: 2026-12-02
+keywords:
+  - SIM card registration
+  - eSIM
+  - mobile networks
+  - data retention
+  - privacy law
+abstract: "Sourced, dated rules on local SIM registration (ID, biometric or none), VPN legality, telecom data retention and data protection law by country, plus the mobile networks that issue travel eSIMs, their owners and where their traffic exits."
