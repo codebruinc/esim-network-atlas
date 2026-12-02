@@ -1,5 +1,7 @@
 # eSIM Network Atlas
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24743612.svg)](https://doi.org/10.5281/zenodo.24743612)
+
 Open, sourced data on mobile SIM rules and eSIM networks, published by [PikaSim](https://pikasim.com/esim-networks).
 
 - **SIM registration laws by country:** whether a local SIM needs ID, ID plus a fingerprint or face scan, or nothing,
@@ -64,6 +66,9 @@ Full method: https://pikasim.com/esim-networks/method
 [CC BY 4.0](LICENSE). Reuse it for anything, including commercially, with a credit to PikaSim and a link to
 https://pikasim.com/esim-networks (or to the SIM registration page if that is what you used). Citation details
 are in [`CITATION.cff`](CITATION.cff); GitHub shows a "Cite this repository" button for it.
+
+DOI: [10.5281/zenodo.24743612](https://doi.org/10.5281/zenodo.24743612) (always the newest version; each monthly
+release is archived on Zenodo with its own version DOI).
 
 ## Corrections
 

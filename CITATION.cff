@@ -8,6 +8,7 @@ authors:
 url: "https://pikasim.com/esim-networks"
 repository-code: "https://github.com/codebruinc/esim-network-atlas"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.24743612
 date-released: 2026-12-02
 keywords:
   - SIM card registration
